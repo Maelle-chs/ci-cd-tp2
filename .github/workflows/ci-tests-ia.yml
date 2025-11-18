@@ -1,0 +1,7 @@
+name: CI - Tests Automatisés avec IA
+
+on:
+  push:
+    branches: [ "develop" ]
+  pull_request:
+    branches: [ "develop" ]
